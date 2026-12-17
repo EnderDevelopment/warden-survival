@@ -1,0 +1,20 @@
+{
+  "format_version": "1.21.30",
+  "minecraft:recipe_shaped": {
+    "description": { "identifier": "warden100:warden_heart_recipe" },
+    "tags": ["crafting_table"],
+    "pattern": [
+      "ESE",
+      "SHS",
+      "ESE"
+    ],
+    "key": {
+      "E": { "item": "minecraft:echo_shard" },
+      "S": { "item": "minecraft:sculk_catalyst" },
+      "H": { "item": "minecraft:heart_of_the_sea" }
+    },
+    "result": {
+      "item": "warden100:warden_heart"
+    }
+  }
+}

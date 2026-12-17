@@ -1,0 +1,17 @@
+{
+  "format_version": "1.21.30",
+  "minecraft:item": {
+    "description": {
+      "identifier": "warden100:sonic_boom",
+      "menu_category": { "category": "items" }
+    },
+    "components": {
+      "minecraft:icon": "sonic_boom",
+      "minecraft:display_name": { "value": "Sonic Boom" },
+      "minecraft:glint": true,
+      "minecraft:max_stack_size": 1,
+      "minecraft:cooldown": { "category": "sonic_boom", "duration": 8 },
+      "minecraft:custom_components": ["warden100:use_sonic_boom"]
+    }
+  }
+}

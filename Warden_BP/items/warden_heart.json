@@ -1,0 +1,17 @@
+{
+  "format_version": "1.21.30",
+  "minecraft:item": {
+    "description": {
+      "identifier": "warden100:warden_heart",
+      "menu_category": { "category": "items" }
+    },
+    "components": {
+      "minecraft:icon": "warden_heart",
+      "minecraft:display_name": { "value": "Warden Heart" },
+      "minecraft:glint": true,
+      "minecraft:max_stack_size": 1,
+      "minecraft:cooldown": { "category": "warden_heart", "duration": 3 },
+      "minecraft:custom_components": ["warden100:use_warden_heart"]
+    }
+  }
+}
